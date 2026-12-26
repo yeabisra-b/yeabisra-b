@@ -25,7 +25,7 @@
     <td><strong>Backend &amp; data</strong><br><sub>NestJS, Node.js, Express, PostgreSQL, Prisma</sub></td>
   </tr>
   <tr>
-    <td align="center" width="48%"><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,linux,nginx,git,githubactions,bruno" width="246" alt="Infrastructure &amp; tools icons"></a></td>
+    <td align="center" width="48%"><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,linux,nginx,git,githubactions" width="81%" alt="Docker, Linux, Nginx, Git and GitHub Actions"></a> <a href="https://www.usebruno.com/"><img src="https://raw.githubusercontent.com/usebruno/bruno/main/assets/images/logo-transparent.png" width="15%" alt="Bruno"></a></td>
     <td><strong>Infrastructure &amp; tools</strong><br><sub>Docker, Linux, Nginx, Git, GitHub Actions, Bruno</sub></td>
   </tr>
 </table>
