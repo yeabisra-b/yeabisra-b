@@ -1,6 +1,6 @@
 <h1 align="center">Hey, I’m Yeabisra Bizuwork 👋</h1>
 
-<h3 align="center">Full-stack engineer from Addis Ababa, Ethiopia</h3>
+<h3 align="center">Full-stack engineer</h3>
 
 <p align="center">
   I build offline-first apps for retailers and command-line tools for developers.
