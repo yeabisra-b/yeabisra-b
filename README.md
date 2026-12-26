@@ -1,32 +1,43 @@
-# Yeabisra Bizuwork
+<h1 align="center">Hey, I’m Yeabisra Bizuwork 👋</h1>
 
-I’m a full-stack engineer in Addis Ababa, Ethiopia. I build software that keeps working when the internet drops, from checkout systems for retailers to mobile ledgers for shop owners.
+<h3 align="center">Full-stack engineer from Addis Ababa, Ethiopia</h3>
 
-**Open to full-time backend and full-stack roles** · [Email me](mailto:byeabisra@gmail.com) · [LinkedIn](https://linkedin.com/in/yeabisrabizuwork)
+<p align="center">
+  I build offline-first apps for retailers and command-line tools for developers.
+</p>
 
-## Debter POS · Offline checkout
+<p align="center">
+  <a href="https://debterpos.com/demo"><strong>Debter POS</strong></a> ·
+  <a href="https://github.com/yeabisra-b/tclip"><strong>tclip</strong></a> ·
+  <a href="https://linkedin.com/in/yeabisrabizuwork">LinkedIn</a> ·
+  <a href="mailto:byeabisra@gmail.com">Email</a>
+</p>
 
-I built [Debter POS](https://debterpos.com) for Ethiopian retailers. Cashiers can complete a sale in Amharic or English even when the shop is offline. [Try the checkout demo →](https://debterpos.com/demo)
+<h2 align="center">My toolkit</h2>
 
-The connection can drop after the server records a sale but before the register gets confirmation. How can the register retry without counting the sale twice?
+<table align="center">
+  <tr>
+    <td align="center" width="48%"><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,rust,dart,py" width="246" alt="Programming language icons"></a></td>
+    <td><strong>Languages</strong><br><sub>TypeScript, JavaScript, Rust, Dart, Python</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="48%"><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,flutter,tailwind,html" width="246" alt="Web &amp; mobile icons"></a></td>
+    <td><strong>Web &amp; mobile</strong><br><sub>React, Next.js, Flutter, Tailwind CSS, HTML</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="48%"><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,postgres,prisma" width="246" alt="Backend &amp; data icons"></a></td>
+    <td><strong>Backend &amp; data</strong><br><sub>NestJS, Node.js, Express, PostgreSQL, Prisma</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="48%"><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,linux,nginx,git,githubactions" width="246" alt="Infrastructure &amp; tools icons"></a></td>
+    <td><strong>Infrastructure &amp; tools</strong><br><sub>Docker, Linux, Nginx, Git, GitHub Actions</sub></td>
+  </tr>
+</table>
 
-I built the sync logic in TypeScript. Each register numbers its sales and saves them in IndexedDB. On reconnect, the React app resends pending sales. The NestJS API checks each register’s sequence numbers to catch duplicates and records each new sale and its stock changes in one PostgreSQL transaction.
+<h2 align="center">GitHub activity</h2>
 
-## Code you can try
+<p align="center">
+  <a href="https://github.com/yeabisra-b?tab=overview"><img src="https://streak-stats.demolab.com?user=yeabisra-b&amp;theme=github-dark-blue&amp;hide_border=true&amp;border_radius=12&amp;background=161B22&amp;ring=36D6BE&amp;fire=36D6BE&amp;currStreakLabel=36D6BE&amp;sideLabels=8CC8FF" width="495" alt="Yeabisra’s GitHub contributions, current streak and longest streak"></a>
+</p>
 
-### [tclip](https://github.com/yeabisra-b/tclip) · Rust
-
-I wrote a small CLI to copy command output straight to the clipboard. Here’s how I copy the latest commit summary from a local Git repository.
-
-```sh
-cargo install tclip
-git log -1 --oneline | tclip
-```
-
-The [published crate](https://crates.io/crates/tclip) handles local copying. The GitHub build also lets you copy from a remote shell over SSH using OSC 52 or a tunnel.
-
-### More repositories
-
-- **Inventory System** pairs a [Flutter client](https://github.com/yeabisra-b/inventory_system_frontend) with an [Express API](https://github.com/yeabisra-b/inventory_system_backend). You can trace a part’s stock balance through deliveries and sales.
-- **[Property Rentals](https://github.com/yeabisra-b/Home-Car-Rental-App)** is a Flutter app where owners list units, manage leases and message tenants.
-- **[VERS](https://github.com/yeabisra-b/vers-Front-end)** gives registration staff and reviewers separate Next.js dashboards for recording and approving vital events.
+<p align="center">Open to full-time backend and full-stack roles · <a href="mailto:byeabisra@gmail.com">Get in touch</a></p>
