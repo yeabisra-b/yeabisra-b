@@ -3,10 +3,6 @@
 <h3 align="center">Full-stack engineer</h3>
 
 <p align="center">
-  I build offline-first apps for retailers and command-line tools for developers.
-</p>
-
-<p align="center">
   <a href="https://debterpos.com/demo"><strong>Debter POS</strong></a> ·
   <a href="https://github.com/yeabisra-b/tclip"><strong>tclip</strong></a> ·
   <a href="https://linkedin.com/in/yeabisrabizuwork">LinkedIn</a> ·
